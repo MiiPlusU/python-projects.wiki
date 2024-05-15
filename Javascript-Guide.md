@@ -21,12 +21,12 @@ There are two limitations on variable names in JavaScript:
 2. The first character must not be a digit.
 
 Examples of valid names:
-`let userName;`
-`let test123;`
+`let userName;
+let test123;`
 
 camelCase is convention
 
 surprisingly these count as valid variable names
-`let $ = 1; // declared a variable with the name "$"`
-`let _ = 2; // and now a variable with the name "_"`
-`alert($ + _); // 3`
+`let $ = 1; // declared a variable with the name "$"
+let _ = 2; // and now a variable with the name "_"
+alert($ + _); // 3`

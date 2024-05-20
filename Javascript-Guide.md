@@ -161,7 +161,7 @@ Division by 0 (zero) also generates Infinity:
 Infinity is a number: typeof Infinity returns number.
 `typeof Infinity;`
 
-`Hexadecimal`
+### Hexadecimal
 JavaScript interprets numeric constants as hexadecimal if they are preceded by 0x.
 `let x = 0xFF;`
 
@@ -186,6 +186,7 @@ let myNumber = 32;
 `Octal (base 8): 40`
 `Binary (base 2): 100000`
 
+### JavaScript Numbers as Objects
 Normally JavaScript numbers are primitive values created from literals:
 `let x = 123;`
 But numbers can also be defined as objects with the keyword new:

@@ -84,3 +84,118 @@ convention is capital-named constants are only used as aliases for “hard-coded
 **An extra variable is good, not evil.**
 
 **Modern JavaScript minifiers and browsers optimize code well enough, so it won’t create performance issues. Using different variables for different values can even help the engine optimize your code.**
+
+## JavaScript Arithmetic (W3 School)
+https://www.w3schools.com/js/js_arithmetic.asp
+The numbers (in an arithmetic operation) are called operands.
+The operation (to be performed between the two operands) is defined by an operator.
+Operator precedence describes the order in which operations are performed in an arithmetic expression.
+
+## JavaScript Numbers(W3 School)
+### Precision
+https://www.w3schools.com/js/js_arithmetic.asp
+Unlike many other programming languages, JavaScript does not define different types of numbers, like integers, short, long, floating-point etc.
+JavaScript numbers are always stored as **double precision floating point numbers**, following the international IEEE 754 standard
+This format stores numbers in 64 bits, where the number (the fraction/mantissa) is stored in bits 0 to 51, the exponent in bits 52 to 62, and the sign in bit 63:
+Integers (numbers without a period or exponent notation) are accurate up to 15 digits.
+`let x = 999999999999999;   // x will be 999999999999999
+let y = 9999999999999999;  // y will be 10000000000000000`
+The maximum number of decimals is 17.
+
+### Adding Numbers and Strings
+add (+) 2 strings, you get a combined string
+add number an string, you get string concatenation
+`let x = 10;
+let y = "20";
+let z = x + y; //you get 1020`
+The JavaScript interpreter works from left to right.
+`let x = 10;
+let y = 20;
+let z = "30";
+let result = x + y + z; //this would equal 3030`
+
+JavaScript will try to convert strings to numbers in all numeric operations:
+`let x = "100";
+let y = "10";
+let z = x / y; //gives you 10`
+But this will not work:
+`let x = "100";
+let y = "10";
+let z = x + y; /gives you 10010 because of string concatenation`
+
+### NaN - Not a Number
+NaN is a JavaScript reserved word indicating that a number is not a legal number.
+Trying to do arithmetic with a non-numeric string will result in NaN (Not a Number):
+`let x = 100 / "Apple";`
+However, if the string is numeric, the result will be a number:
+`let x = 100 / "10";`
+
+You can use the global JavaScript function isNaN() to find out if a value is a not a number:
+`let x = 100 / "Apple";`
+`isNaN(x);`
+
+Watch out for NaN. If you use NaN in a mathematical operation, the result will also be NaN:
+`let x = NaN;`
+`let y = 5;`
+`let z = x + y;`
+
+Or the result might be a concatenation like NaN5:
+`let x = NaN;
+let y = "5";
+let z = x + y;`
+
+NaN is a number: typeof NaN returns number:
+
+### Infinity
+Infinity (or -Infinity) is the value JavaScript will return if you calculate a number outside the largest possible number.
+`let myNumber = 2;
+// Execute until Infinity
+while (myNumber != Infinity) {
+  myNumber = myNumber * myNumber;
+}`
+
+Division by 0 (zero) also generates Infinity:
+`let x =  2 / 0;`
+`let y = -2 / 0;`
+
+Infinity is a number: typeof Infinity returns number.
+`typeof Infinity;`
+
+`Hexadecimal`
+JavaScript interprets numeric constants as hexadecimal if they are preceded by 0x.
+`let x = 0xFF;`
+
+**Never write a number with a leading zero (like 07).**
+**Some JavaScript versions interpret numbers as octal if they are written with a leading zero.**
+By default, JavaScript displays numbers as base 10 decimals.
+But you can use the toString() method to output numbers from base 2 to base 36.
+**Hexadecimal is base 16. Decimal is base 10. Octal is base 8. Binary is base 2.**
+let myNumber = 32;
+`myNumber.toString(32);` 
+`myNumber.toString(16);`
+`myNumber.toString(12);`
+`myNumber.toString(10);`
+`myNumber.toString(8);`
+`myNumber.toString(2);`
+
+`Hexatrigesimal (base 36): w`
+`Duotrigesimal (base 32): 10`
+`Hexadecimal (base 16): 20`
+`Duodecimal (base 12): 28`
+`Decimal (base 10): 32`
+`Octal (base 8): 40`
+`Binary (base 2): 100000`
+
+Normally JavaScript numbers are primitive values created from literals:
+`let x = 123;`
+But numbers can also be defined as objects with the keyword new:
+`let y = new Number(123);`
+one is typeof number one is typeof object
+**Do not create Number objects.**
+**The new keyword complicates the code and slows down execution speed.**
+**Number Objects can produce unexpected results:**
+**Comparing two JavaScript objects always returns false.**
+
+== compares two values after converting them to a common type
+=== compares two values without converting them to a common type, This means the values must be of the same type and have the same value for the comparison to return true. Here are some examples:
+![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/28b06df3-fd47-40d4-9131-c177ccfdc507)

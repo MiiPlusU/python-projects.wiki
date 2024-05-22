@@ -200,3 +200,16 @@ one is typeof number one is typeof object
 == compares two values after converting them to a common type
 === compares two values without converting them to a common type, This means the values must be of the same type and have the same value for the comparison to return true. Here are some examples:
 ![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/28b06df3-fd47-40d4-9131-c177ccfdc507)
+
+## Basic math in JavaScript — numbers and operators
+
+### Types of Numbers
+Decimal is base 10 meaning it uses 0-9 in each digit
+Binary the lowest language of computers uses 0s and 1s
+Octal is base 8, uses 0-7
+Hexadecimal is base 16, uses 0-9 and then a-f in each digit
+**Javascript has one data type for integers and decimals, and its called Number, meaning you handle them exactly the same way**
+typeof is an operator, and its used like: 
+`typeof myInt; //returns number
+typeof myFloat; //returns number
+`

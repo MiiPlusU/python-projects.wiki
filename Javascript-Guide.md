@@ -239,4 +239,4 @@ Comparison Operator (True and False)
 `=== !== < > <= >=`
 strictly equal and non strictly equal checks values and data types
 **RECOMMEND STICKING WITH STRICTLIES**
-== != are not strict and will only check if values are the same
+`== !=` are not strict and will only check if values are the same

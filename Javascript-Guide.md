@@ -240,3 +240,9 @@ Comparison Operator (True and False)
 strictly equal and non strictly equal checks values and data types
 **RECOMMEND STICKING WITH STRICTLIES**
 `== !=` are not strict and will only check if values are the same
+
+use case:
+* Display the correct text label on a button depending on whether a feature is turned on or off
+* Display a game over message if a game is over or a victory message if the game has been won
+* Display the correct seasonal greeting depending on what holiday season it is
+* Zoom a map in or out depending on what zoom level is selected

@@ -246,3 +246,5 @@ use case:
 * Display a game over message if a game is over or a victory message if the game has been won
 * Display the correct seasonal greeting depending on what holiday season it is
 * Zoom a map in or out depending on what zoom level is selected
+
+a control that swaps between two states is generally referred to as a toggle

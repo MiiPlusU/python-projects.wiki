@@ -213,3 +213,30 @@ typeof is an operator, and its used like:
 `typeof myInt; //returns number
 typeof myFloat; //returns number
 `
+### Useful Number Methods
+the Number object is an instance that represents all standard numbers used in javascript
+`const lotsOfDecimal = 1.766584958675746364;
+lotsOfDecimal;
+const twoDecimalPlaces = lotsOfDecimal.toFixed(2);
+twoDecimalPlaces;
+`
+Sometimes a number is stored as a string such as in a form, to typecast string to a number you do
+`let myNumber = "74";
+myNumber = Number(myNumber) + 3;
+`
+
+### Operators
+Arithmetic operators are the same as in Python
+`+-%*/**`
+sometimes exponents are expressed like this
+`Math.pow(7, 3)`
+operator precedence follows pemdas, use parenthesis to override operator precedence
+`(num2 + num1) / (8 + 2);`
+Decrement and Increment operators are the same as in Python
+Assignment operators are the same as in Python
+`+= -= *= /=`
+Comparison Operator (True and False)
+`=== !== < > <= >=`
+strictly equal and non strictly equal checks values and data types
+**RECOMMEND STICKING WITH STRICTLIES**
+== != are not strict and will only check if values are the same

@@ -233,6 +233,8 @@ sometimes exponents are expressed like this
 operator precedence follows pemdas, use parenthesis to override operator precedence
 `(num2 + num1) / (8 + 2);`
 Decrement and Increment operators are the same as in Python
+postfix form places the increment and decrement operators after
+prefix form place them before
 `i++ i--`
 Assignment operators are the same as in Python
 `+= -= *= /=`

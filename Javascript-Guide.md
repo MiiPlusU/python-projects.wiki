@@ -305,3 +305,16 @@ for (a = 1, b = 3, c = a * b; a < 10; a++) {
  ...
 }`
 tricks like these used in many JavaScript frameworks, but don't often improve readability, so think before using
+
+### Random tips:
+to prompt the user
+`
+let a = prompt("First number?", 1);
+let b = prompt("Second number?", 2);
+
+alert(a + b); // 12
+`
+to convert to a number:
+`let a = +prompt("First number?", 1);`
+or
+'let a = Number(prompt("First number?", 1));'

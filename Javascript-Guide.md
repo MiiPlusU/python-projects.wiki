@@ -232,14 +232,42 @@ sometimes exponents are expressed like this
 `Math.pow(7, 3)`
 operator precedence follows pemdas, use parenthesis to override operator precedence
 `(num2 + num1) / (8 + 2);`
+
 Decrement and Increment operators are the same as in Python
-postfix form places the increment and decrement operators after
-prefix form place them before
+postfix form places the increment and decrement operators after, It maintains the value after the increment
+prefix form place them before, it also maintains the value before the increment/decrement
 `i++ i--`
+ex 1:
+`
+let counter = 1;
+let a = ++counter; // (*)
+
+alert(a); // 2
+`
+ex 2:
+`
+let counter = 1;
+let a = counter++; // (*) changed ++counter to counter++
+
+alert(a); // 1
+`
+The operators ++/-- can be used inside expressions as well. Their precedence is higher than most other arithmetical operations.
+ex 1:
+`let counter = 1;
+alert( 2 * ++counter ); // 4
+`
+ex 2:
+`
+let counter = 1;
+alert( 2 * counter++ ); // 2, because counter++ returns the "old" value
+`
+
 Assignment operators are the same as in Python
 `+= -= *= /=`
+
 Comparison Operator (True and False)
 `=== !== < > <= >=`
+
 strictly equal and non strictly equal checks values and data types
 **RECOMMEND STICKING WITH STRICTLIES**
 `== !=` are not strict and will only check if values are the same
@@ -251,3 +279,29 @@ use case:
 * Zoom a map in or out depending on what zoom level is selected
 
 a control that swaps between two states is generally referred to as a toggle
+
+### Bitwise operators
+Bitwise operators treat arguments as 32-bit integer numbers and work on the level of their binary representation.
+These operators are not JavaScript-specific. They are supported in most programming languages.
+* AND ( & )
+* OR ( | )
+* XOR ( ^ )
+* NOT ( ~ )
+* LEFT SHIFT ( << )
+* RIGHT SHIFT ( >> )
+* ZERO-FILL RIGHT SHIFT ( >>> )
+
+### Comma
+all expressions evaluated but only the final one's result is returned
+ie:
+`
+let a = (1 + 2, 3 + 4);
+
+alert( a ); // 7 (the result of 3 + 4)
+`
+complex use case where it can be applied:
+`// three operations in one line
+for (a = 1, b = 3, c = a * b; a < 10; a++) {
+ ...
+}`
+tricks like these used in many JavaScript frameworks, but don't often improve readability, so think before using

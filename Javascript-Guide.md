@@ -333,3 +333,44 @@ alert( "not a number" / 2 ); // NaN, such division is erroneous`
 In JavaScript, the “number” type cannot safely represent integer values larger than (2^53-1) (that’s 9007199254740991), or less than -(2^53-1) for negatives.
 
 ### BigInt
+A BigInt value is created by appending n to the end of an integer
+use case: 
+* for cryptography or microsecond-precision timestamps
+* for numbers beyond this range ±(2^53-1)
+`// the "n" at the end means it's a BigInt
+const bigInt = 1234567890123456789012345678901234567890n;`
+
+### Strings
+* Double quotes: "Hello"
+* Single quotes: 'Hello'
+* Backticks: `Hello`
+**Backticks are the ones that allow you to embed things like variables and expressions**
+`let name = "John";
+
+// embed a variable
+alert( `Hello, ${name}!` ); // Hello, John!
+
+// embed an expression
+alert( `the result is ${1 + 2}` ); // the result is 3`
+
+### Booleans
+Same as in python, written with lowercase though
+`true`
+`false`
+
+### Null
+In JavaScript, null is not a “reference to a non-existing object” or a “null pointer” like in some other languages.
+means nothing, empty, or unknown value and it forms its own type
+`let age = null;`
+
+### Undefined
+undefined type means value not defined and it is its own type
+`let age;
+
+alert(age); // shows "undefined"`
+Technically, it is possible to explicitly assign undefined to a variable:
+`let age = 100;
+// change the value to undefined
+age = undefined;
+alert(age); // "undefined"`
+…But we don’t recommend doing that. Normally, one uses null to assign an “empty” or “unknown” value to a variable, while undefined is reserved as a default initial value for unassigned things.

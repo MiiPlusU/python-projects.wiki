@@ -374,3 +374,17 @@ Technically, it is possible to explicitly assign undefined to a variable:
 age = undefined;
 alert(age); // "undefined"`
 …But we don’t recommend doing that. Normally, one uses null to assign an “empty” or “unknown” value to a variable, while undefined is reserved as a default initial value for unassigned things.
+
+### Objects
+Objects are a type
+As opposed to primitives which contain 1 type of data, objects can contain a collection of different types
+symbol type is used to create unique identifiers for objects
+
+### typeof
+`typeof null // "object"  (2)`
+numm should dbe its own type but outputs object due to an identified error from back in the day, this error was kept for compatibility 
+`typeof alert // "function"  (3)`
+functions actually belong to the object type in javascript, another earlier identified error kept for compatibility
+functions themselves are not a type in javascript
+**To put it clear: typeof is an operator, not a function. The parentheses here aren’t a part of typeof. It’s the kind of parentheses used for mathematical grouping.**
+typeof x is more commonn

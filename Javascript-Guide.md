@@ -318,3 +318,18 @@ to convert to a number:
 `let a = +prompt("First number?", 1);`
 or
 'let a = Number(prompt("First number?", 1));'
+
+## Data Types
+https://javascript.info/types
+Dynamically typed means variables are not bound to a data type, meaning you can assign a variable one data type and then reassign it another one later
+`// no error
+let message = "hello";
+message = 123456;
+`
+Special numeric values (still number type): Infinity, -Infinity and NaN
+`alert( 1 / 0 ); // Infinity
+alert( Infinity ); // Infinity
+alert( "not a number" / 2 ); // NaN, such division is erroneous`
+In JavaScript, the “number” type cannot safely represent integer values larger than (2^53-1) (that’s 9007199254740991), or less than -(2^53-1) for negatives.
+
+### BigInt

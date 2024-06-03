@@ -382,9 +382,83 @@ symbol type is used to create unique identifiers for objects
 
 ### typeof
 `typeof null // "object"  (2)`
-numm should dbe its own type but outputs object due to an identified error from back in the day, this error was kept for compatibility 
+should be its own type but outputs object due to an identified error from back in the day, this error was kept for compatibility 
 `typeof alert // "function"  (3)`
 functions actually belong to the object type in javascript, another earlier identified error kept for compatibility
 functions themselves are not a type in javascript
 **To put it clear: typeof is an operator, not a function. The parentheses here aren’t a part of typeof. It’s the kind of parentheses used for mathematical grouping.**
 typeof x is more commonn
+
+## Handling text — strings in JavaScript
+Errors": 
+* * If the browser doesn't recognize the unquoted text, then an error is raised (e.g., "missing; before statement")
+* * If the browser can detect where a string starts but not its end (owing to the missing second quote), it reports an "unterminated string literal" error
+strings using backticks are a special kind of string called ****template literal****, you can embed JavaScript into it and declare it over multiple lines (scroll up for example)
+
+### Concatenation using "+" and template literals
+ex 1:
+``const greeting = "Hello";
+const name = "Chris";
+console.log(greeting + ", " + name); // "Hello, Chris"``
+ex 2:
+``const greeting = "Hello";
+const name = "Chris";
+console.log(`${greeting}, ${name}`); // "Hello, Chris"
+``
+
+### including expressions in strings
+ex:
+``const song = "Fight the Youth";
+const score = 9;
+const highestScore = 10;
+const output = `I like the song ${song}. I gave it a score of ${
+  (score / highestScore) * 100
+}%.`;
+console.log(output); // "I like the song Fight the Youth. I gave it a score of 90%."
+``
+
+### Multiline Strings
+template literals respect line breaks in source code so this works:
+``const newline = `One day you finally knew
+what you had to do, and began,`;
+console.log(newline);
+
+/*
+One day you finally knew
+what you had to do, and began,
+*/
+``
+normal strings you have to use the line break character (\n):
+``const newline = "One day you finally knew\nwhat you had to do, and began,";
+console.log(newline);
+
+/*
+One day you finally knew
+what you had to do, and began,
+*/
+``
+
+### Including Quotes in strings
+ex 1 mix and match:
+``const goodQuotes1 = 'She said "I think so!"';
+const goodQuotes2 = `She said "I'm not going in there!"`;
+``
+ex 2 escape character (\) treats the character as text:
+``const bigmouth = 'I\'ve got no right to take my place…';
+console.log(bigmouth);
+``
+
+### Numbers vs. strings (Typecasting)
+Typecast string to a num:
+``const myString = "123";
+const myNum = Number(myString);
+console.log(typeof myNum);
+// number
+``
+
+Typecast num to string:
+``const myNum2 = 123;
+const myString2 = String(myNum2);
+console.log(typeof myString2);
+// string
+``

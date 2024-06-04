@@ -468,16 +468,23 @@ length **property**
 `let text = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 let length = text.length;`
 
-The charAt() **method **returns the character at a specified index (position) in a string:
+### Extracting String Characters
+There are 4 methods for extracting string characters:
+* The at(position) Method
+* The charAt(position) Method
+* The charCodeAt(position) Method
+* Using property access [] like in arrays
+
+### The charAt() **method **returns the character at a specified index (position) in a string:
 `let text = "HELLO WORLD";
 let char = text.charAt(0); /returns H the first letter`
 
-The charCodeAt() method returns the code of the character at a specified index in a string:
+### The charCodeAt() method returns the code of the character at a specified index in a string:
 The method returns a UTF-16 code (an integer between 0 and 65535)
 `let text = "HELLO WORLD";
 let char = text.charCodeAt(0);`
 
-[ES2022](https://www.w3schools.com/js/js_2022.asp) introduced the string method at():
+### ES2022 introduced the string method at():
 The at() method returns the character at a specified index (position) in a string.
 The at() method is supported in all modern browsers since March 2022
 Now you can use myString.at(-2) instead of charAt(myString.length-2)
@@ -490,3 +497,18 @@ can also string slice, it is read only and it is called property access in JavaS
 let letter = name[2];`
 `str[0] = 'A' //DOES NOT WORK`
 If no character is found, [ ] returns undefined, while charAt() returns an empty string.
+
+### Extracting String Parts
+There are 3 methods for extracting a part of a string:
+* slice(start, end)
+* substring(start, end)
+* substr(start, length)
+
+### slice()
+`let text = "Apple, Banana, Kiwi";
+let part = text.slice(7, 13); //outputs banana`
+**JavaScript counts positions from zero.**
+**First position is 0.**
+**Second position is 1.**
+**Can also slice negatives and you only need 1 argument minmum, 2 max**
+

@@ -512,3 +512,47 @@ let part = text.slice(7, 13); //outputs banana`
 **Second position is 1.**
 **Can also slice negatives and you only need 1 argument minmum, 2 max**
 
+### substring()
+the difference between slice and substring is going past the start and end values is still 0 for substring
+`let str = "Apple, Banana, Kiwi";
+let part = str.substring(7, 13);`
+If you omit the second parameter, substring() will slice out the rest of the string.
+
+### substr()
+The difference is that the second parameter specifies the length of the extracted part.
+`let str = "Apple, Banana, Kiwi";
+let part = str.substr(7, 6) /6 is the length;`
+If the first parameter is negative, the position counts from the end of the string.
+
+If you omit the second parameter, all three will slice out the rest of the string.
+
+### Converting to Upper and Lower Case
+A string is converted to upper case with toUpperCase():
+A string is converted to lower case with toLowerCase():
+uppercase ex:
+`let text1 = "Hello World!";
+let text2 = text1.toUpperCase();`
+lowercase ex:
+`let text1 = "Hello World!";       // String
+let text2 = text1.toLowerCase();  // text2 is text1 converted to lower`
+
+### concat()
+`let text1 = "Hello";
+let text2 = "World";
+let text3 = text1.concat(" ", text2);`
+The concat() method can be used instead of the plus operator. These two lines do the same:
+`text = "Hello" + " " + "World!";
+text = "Hello".concat(" ", "World!");`
+
+**all string methods return a new string, they don't modify the original, strings are immutable**
+
+### trim()
+The trim() method removes whitespace from both sides of a string:
+`let text1 = "      Hello World!      ";
+let text2 = text1.trim();`
+
+### trimStart()
+removes whitespace at beginning of string
+The trimStart() method works like trim(), but removes whitespace only from the start of a string.
+`let text1 = "     Hello World!     ";
+let text2 = text1.trimStart();`

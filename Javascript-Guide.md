@@ -521,7 +521,7 @@ If you omit the second parameter, substring() will slice out the rest of the str
 ### substr()
 The difference is that the second parameter specifies the length of the extracted part.
 `let str = "Apple, Banana, Kiwi";
-let part = str.substr(7, 6) /6 is the length;`
+let part = str.substr(7, 6) //6 is the length;`
 If the first parameter is negative, the position counts from the end of the string.
 
 If you omit the second parameter, all three will slice out the rest of the string.
@@ -556,3 +556,13 @@ removes whitespace at beginning of string
 The trimStart() method works like trim(), but removes whitespace only from the start of a string.
 `let text1 = "     Hello World!     ";
 let text2 = text1.trimStart();`
+
+
+#trimEnd()
+The trimEnd() method works like trim(), but removes whitespace only from the end of a string.
+
+### padStart()
+pads a string from the start.
+It pads a string with another string (multiple times) until it reaches a given length.
+`let text = "5";
+let padded = text.padStart(4,"0"); /0004`

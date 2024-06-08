@@ -565,4 +565,7 @@ The trimEnd() method works like trim(), but removes whitespace only from the end
 pads a string from the start.
 It pads a string with another string (multiple times) until it reaches a given length.
 `let text = "5";
-let padded = text.padStart(4,"0"); /0004`
+let padded = text.padStart(4,"0"); //0004`
+**padStart() is not supported in Internet Explorer.**
+
+

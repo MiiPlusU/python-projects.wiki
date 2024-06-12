@@ -567,5 +567,45 @@ It pads a string with another string (multiple times) until it reaches a given l
 `let text = "5";
 let padded = text.padStart(4,"0"); //0004`
 **padStart() is not supported in Internet Explorer.**
+`let text = "5";
+let padded = text.padStart(4,"x"); /xxx4`
+**To pad a number, convert the number to a string first.**
+
+### padEnd()
+`let text = "5";
+let padded = text.padEnd(4,"0"); /0005`
 
 
+### repeat()
+The repeat() method returns a string with a number of copies of a string.
+The repeat() method returns a new string.
+The repeat() method does not change the original string.
+`let text = "Hello world!";`
+`let result = text.repeat(2);`
+
+
+### replace()
+`let text = "Please visit Microsoft!";`
+`let newText = text.replace("Microsoft", "W3Schools");`
+
+regular expression example case insensitive:
+`let text = "Please visit Microsoft!";
+let newText = text.replace(/MICROSOFT/i, "W3Schools");`
+
+regular expression example global flag:
+`let text = "Please visit Microsoft and Microsoft!";
+let newText = text.replace(/Microsoft/g, "W3Schools");`
+
+### replaceAll()
+used same as replace, however
+If the parameter is a regular expression, the global flag (g) must be set, otherwise a TypeError is thrown.
+`text = text.replaceAll(/Cats/g,"Dogs");
+text = text.replaceAll(/cats/g,"dogs");`
+
+### Converting a String to an Array
+A string can be converted to an array with the split() method:
+`text.split(",")    // Split on commas
+text.split(" ")    // Split on spaces
+text.split("|")    // Split on pipe`
+If the separator is omitted, the returned array will contain the whole string in index [0].
+If the separator is "", the returned array will be an array of single characters:

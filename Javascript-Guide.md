@@ -664,3 +664,6 @@ small()	Displays a string using a small font
 strike()	Displays a string with a strikethrough
 sub()	Displays a string as subscript text
 sup()	Displays a string as superscript text
+
+### Comparisons / Javascript.info
+https://javascript.info/comparison

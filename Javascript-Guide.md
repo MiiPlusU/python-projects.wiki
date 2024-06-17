@@ -667,3 +667,31 @@ sup()	Displays a string as superscript text
 
 ### Comparisons / Javascript.info
 https://javascript.info/comparison
+same as in python
+Equals: a == b, please note the double equality sign == means the equality test, while a single one a = b means an assignment.
+Javascript uses the comparison operator to compare strings in “dictionary” or “lexicographical” order. In other words, strings are compared letter-by-letter.
+`alert( 'Z' > 'A' ); // true
+alert( 'Glow' > 'Glee' ); // true
+alert( 'Bee' > 'Be' ); // true`
+**compares them using unicode index, that's also why lowercase is greater than upper**
+`alert( '2' > 1 ); // true, string '2' becomes a number 2
+alert( '01' == 1 ); // true, string '01' becomes a number 1`
+`alert( '' == false ); // true`
+`alert( 0 === false ); // false, because the types are different`
+
+### Comparison with null and undefined
+strict equal check vs non strict equal check
+`alert( null === undefined ); // false`
+Null and undefined are different types.
+`alert( null == undefined ); // true`
+**When using comparison operators (>=, <=, <, >), JavaScript tries to coerce values to a common type before making the comparison.**
+Also keep in mind null is an absence of a value, should not technically equal any number
+`alert( null > 0 );  // (1) false
+alert( null == 0 ); // (2) false
+alert( null >= 0 ); // (3) true`
+
+Undefined gets converted to NaN which returns false for all comparisons
+`alert( undefined > 0 ); // false (1)`
+`alert( undefined < 0 ); // false (2)`
+`alert( undefined == 0 ); // false (3)`
+**undefined only equals null, undefined and no other value**

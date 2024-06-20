@@ -694,3 +694,18 @@ Undefined gets converted to NaN which returns false for all comparisons
 `alert( undefined < 0 ); // false (2)`
 `alert( undefined == 0 ); // false (3)`
 **undefined only equals null, undefined and no other value**
+
+### JavaScript if, else, and else if
+https://www.w3schools.com/js/js_if_else.asp
+`if (condition1) {
+  //  block of code to be executed if condition1 is true
+} else if (condition2) {
+  //  block of code to be executed if the condition1 is false and condition2 is true
+} else {
+  //  block of code to be executed if the condition1 is false and condition2 is false
+}`
+
+### Logical Operators
+|| or
+&& and
+! not

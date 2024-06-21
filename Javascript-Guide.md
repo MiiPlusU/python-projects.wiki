@@ -707,5 +707,8 @@ https://www.w3schools.com/js/js_if_else.asp
 
 ### Logical Operators
 || or
+In other words, a chain of OR || returns the first truthy value or the last one if no truthy value is found.
+
 && and
 ! not
+?? (Nullish Coalescing)

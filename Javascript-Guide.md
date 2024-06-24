@@ -682,7 +682,7 @@ alert( '01' == 1 ); // true, string '01' becomes a number 1`
 strict equal check vs non strict equal check
 `alert( null === undefined ); // false`
 Null and undefined are different types.
-`alert( null == undefined ); // true`
+`alert( null == undefined ); // true`]
 **When using comparison operators (>=, <=, <, >), JavaScript tries to coerce values to a common type before making the comparison.**
 Also keep in mind null is an absence of a value, should not technically equal any number
 `alert( null > 0 );  // (1) false
@@ -708,7 +708,28 @@ https://www.w3schools.com/js/js_if_else.asp
 ### Logical Operators
 || or
 In other words, a chain of OR || returns the first truthy value or the last one if no truthy value is found.
+`alert( 1 || 0 ); // 1 (1 is truthy)
+
+alert( null || 1 ); // 1 (1 is the first truthy value)
+alert( null || 0 || 1 ); // 1 (the first truthy value)
+
+alert( undefined || null || 0 ); // 0 (all falsy, returns the last value)`
+`let firstName = "";
+let lastName = "";
+let nickName = "SuperCoder";
+
+alert( firstName || lastName || nickName || "Anonymous"); // SuperCoder`
+Short-circuit evaluation
+It means that || processes its arguments until the first truthy value is reached, and then the value is returned immediately, without even touching the other argument.
+The importance of this feature becomes obvious if an operand isn’t just a value, but an expression with a side effect, such as a variable assignment or a function call.
+`true || alert("not printed");
+false || alert("printed");`
 
 && and
+`alert( true && true );   // true
+alert( false && true );  // false
+alert( true && false );  // false
+alert( false && false ); // false`
+
 ! not
 ?? (Nullish Coalescing)

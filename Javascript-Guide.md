@@ -733,3 +733,10 @@ alert( false && false ); // false`
 
 ! not
 ?? (Nullish Coalescing)
+
+## JavaScript Developer Tools
+Use the Styles pane to see how an element looks when a CSS class is applied to or removed from an element.
+Click .cls. DevTools reveals a text box where you can add classes to the selected element.
+
+Add a pseudostate to a class
+Use the Styles pane to apply a CSS pseudostate to an element. DevTools supports [:active](https://developer.mozilla.org/docs/Web/CSS/:active), [:focus](https://developer.mozilla.org/docs/Web/CSS/:focus), [:focus-within](https://developer.mozilla.org/docs/Web/CSS/:focus-within), [:target](https://developer.mozilla.org/docs/Web/CSS/:target), [:hover](https://developer.mozilla.org/docs/Web/CSS/:hover), [:visited](https://developer.mozilla.org/docs/Web/CSS/:visited), or [focus-visible](https://developer.mozilla.org/docs/Web/CSS/:focus-visible).

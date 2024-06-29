@@ -735,8 +735,28 @@ alert( false && false ); // false`
 ?? (Nullish Coalescing)
 
 ## JavaScript Developer Tools
+### View and change CSS
+https://developer.chrome.com/docs/devtools/css/
+
 Use the Styles pane to see how an element looks when a CSS class is applied to or removed from an element.
+
 Click .cls. DevTools reveals a text box where you can add classes to the selected element.
 
 Add a pseudostate to a class
+In web design, pseudostates are special types of selectors in CSS (Cascading Style Sheets) that apply styles to elements based on their state or user interactions. They allow you to define styles for specific states of an element without needing to use JavaScript. Common pseudostates include:
+
+In the Styles pane, click :hov
 Use the Styles pane to apply a CSS pseudostate to an element. DevTools supports [:active](https://developer.mozilla.org/docs/Web/CSS/:active), [:focus](https://developer.mozilla.org/docs/Web/CSS/:focus), [:focus-within](https://developer.mozilla.org/docs/Web/CSS/:focus-within), [:target](https://developer.mozilla.org/docs/Web/CSS/:target), [:hover](https://developer.mozilla.org/docs/Web/CSS/:hover), [:visited](https://developer.mozilla.org/docs/Web/CSS/:visited), or [focus-visible](https://developer.mozilla.org/docs/Web/CSS/:focus-visible).
+
+to change the margin/padding/border/content:
+see the Box Model, click the Show sidebar ![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/728f280b-57cd-4044-8f1f-3a4981daaabd).  Show sidebar button in the action bar on the Styles pane. 
+Double-click the part of the Box Model u want to edit and change it
+![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/40e9776d-0bef-4e6d-b3ab-bf8878c84182)
+The Box Model defaults to pixels, but it also accepts other values, such as 25%, or 10vw.
+
+### CSS features reference
+
+
+
+
+

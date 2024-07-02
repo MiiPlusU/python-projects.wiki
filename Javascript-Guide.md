@@ -755,8 +755,27 @@ Double-click the part of the Box Model u want to edit and change it
 The Box Model defaults to pixels, but it also accepts other values, such as 25%, or 10vw.
 
 ### CSS features reference
+hover over css in styles in dev tools to see tooltips, click learn more takes you to an mdn guide
+To turn the tooltips off, check Checkbox. Don't show.
+To turn them back on, check Settings. [Settings > Preferences > Elements](https://developer.chrome.com/docs/devtools/settings/preferences#elements) > Checkbox. Show CSS documentation tooltip.
+
+Hover over a selector to see a tooltip with its [specificity](https://developer.mozilla.org/docs/Web/CSS/Specificity) weight.
+
+At-rules are like built in css functions you can use, some are conditional
+At-rules are CSS statements that let you control CSS behavior. Elements > Styles shows the following at-rules in dedicated sections:
+ex:
+![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/817b4ba0-db38-4c0b-ae0d-cd64f6954d50)
 
 
+[@property](https://developer.chrome.com/docs/devtools/css/reference/#property)
+[@supports](https://developer.chrome.com/docs/devtools/css/reference/#supports)
+[@scope](https://developer.chrome.com/docs/devtools/css/reference/#scope)
+[@font-palette-values](https://developer.chrome.com/docs/devtools/css/reference/#font-palette-values)
+[@position-try](https://developer.chrome.com/docs/devtools/css/reference/#position-try)
 
+The tooltip with specificity weight of a matched selector.
 
+Use the Filter box on the Styles and Computed tabs to search for specific CSS properties or values.
+To also search inherited properties in the Computed tab, check the Show All checkbox.
+![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/673a01b2-5fa4-4f88-b2dd-4101eeeaba5c)
 

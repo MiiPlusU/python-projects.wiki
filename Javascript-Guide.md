@@ -779,3 +779,49 @@ Use the Filter box on the Styles and Computed tabs to search for specific CSS pr
 To also search inherited properties in the Computed tab, check the Show All checkbox.
 ![image](https://github.com/MiiPlusU/Coding-Projects/assets/77511111/673a01b2-5fa4-4f88-b2dd-4101eeeaba5c)
 
+To navigate the Computed tab, group the filtered properties in collapsible categories by checking Group.
+
+If you switch focus from the page to DevTools, some overlay elements automatically hide if they are triggered by focus. For example, drop-down lists, menus, or date pickers. The check_box Emulate a focused page option lets you debug such an element as if it is in focus.
+
+ctrl + shift + p opens command menu
+
+To view the layer order, click the layer name or the Toggle layers. Toggle CSS layers view button.
+
+The page layer has the highest specificity, therefore the element's background is green.
+
+The Coverage tab shows you what CSS a page actually uses.
+
+* Copy declaration. Copies the property and its value in CSS syntax: css property: value;
+* Copy property. Copies only the property name.
+* Copy value. Copies only the value.
+* Copy rule. Copies the entire CSS rule: css selector[, selector] { property: value; property: value; ... }
+* Copy declaration as JS. Copies the property and its value in JavaScript syntax: js propertyInCamelCase: 'value'
+* Copy all declarations. Copies all properties and their values in the CSS rule: css property: value; property: value; ...
+* Copy all declarations as JS. Copies all properties and their values in JavaScript syntax: ```js propertyInCamelCase: 'value', propertyInCamelCase: 'value', ...
+
+Change enumerable values with keyboard shortcuts
+While editing an enumerable value of a declaration, for example, font-size, you can use the following keyboard shortcuts to increment the value by a fixed amount:
+
+Option+Up (Mac) or Alt+Up (Windows, Linux) to increment by 0.1.
+Up to change the value by 1, or by 0.1 if the current value is between -1 and 1.
+Shift+Up to increment by 10.
+Shift+Command+Up (Mac) or Control+Shift+Page Up (Windows, Linux) to increment the value by 100.
+Copy all CSS changes. [Copies the changes](https://developer.chrome.com/docs/devtools/css/reference/#copy-css-changes) you make in the Styles tab across all declarations.
+
+View computed value. Takes you to the [Computed tab](https://developer.chrome.com/docs/devtools/css/reference/#computed).
+
+https://developer.chrome.com/docs/devtools/css/reference/#change-length-value
+
+Emulate light and dark theme preferences and enable automatic dark mode
+To toggle [automatic dark mode](https://developer.chrome.com/blog/auto-dark-theme) or emulate the user's preference of [light or dark themes](https://web.dev/prefers-color-scheme/):
+
+On the Elements > Styles tab, click Toggle common rendering emulations.Toggle common rendering emulations. Toggle common rendering emulations.
+Select one of the following from the drop-down list:
+
+prefers-color-scheme: light. Indicates that the user prefers the light theme.
+prefers-color-scheme: dark. Indicates that the user prefers the dark theme.
+Automatic dark mode. Displays your page in dark mode even if you didn't implement it. Additionally, sets prefers-color-scheme to dark automatically.
+
+plus sign adds new style rule
+
+you can edit shadow and transition animation in styles

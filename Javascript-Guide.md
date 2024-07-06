@@ -825,3 +825,33 @@ Automatic dark mode. Displays your page in dark mode even if you didn't implemen
 plus sign adds new style rule
 
 you can edit shadow and transition animation in styles
+
+## Error Handling
+Error can display a link directing you to the error in sources tab of dev tools
+
+stack trace leads to origin of error
+
+most common errors
+syntax, reference, type
+[Syntax error](https://www.theodinproject.com/lessons/foundations-understanding-errors#syntax-error)
+A syntax error occurs when the code you are trying to run is not written correctly, i.e., in accordance with the grammatical rules of JavaScript. For example this:
+
+function helloWorld() {
+  console.log "Hello World!"
+}
+will throw the following error, because we forgot the parentheses for console.log()!
+
+Syntax Error Example
+
+[Reference error](https://www.theodinproject.com/lessons/foundations-understanding-errors#reference-error)
+We covered reference errors in the first example in this lesson, but it’s important to remember that these arise because whatever variable you are trying to reference does not exist (within the current scope) - or it has been spelled incorrectly!
+
+[Type error](https://www.theodinproject.com/lessons/foundations-understanding-errors#type-error)
+These errors are thrown for a few different reasons:
+
+Per MDN, a TypeError may be thrown when:
+
+an operand or argument passed to a function is incompatible with the type expected by that operator or function;
+or when attempting to modify a value that cannot be changed;
+or when attempting to use a value in an inappropriate way.
+Say we hav
